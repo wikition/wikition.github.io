@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trip packing list generator | wikition</title>
+<meta name="description" content="Enter your nights, weather, plans and laundry, and get a packing and to-do list with amounts worked out. Edit it, tick it off, print it or share it.">
+<link rel="canonical" href="https://wikition.github.io/">
+<meta property="og:title" content="Trip packing list generator">
+<meta property="og:description" content="A packing and to-do list with the amounts worked out for your trip.">
+<meta property="og:url" content="https://wikition.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 3h16l5 7v19H3V10z' fill='%23bf4308'/%3E%3Ccircle cx='16' cy='9' r='3' fill='%23fff'/%3E%3Cpath d='M9 17h14M9 23h9' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<form id="tag" class="tag" autocomplete="off">
+  <div class="hole" aria-hidden="true"></div>
+  <h1>Trip packing list</h1>
+  <label for="name">Trip name (optional)</label><input id="name" maxlength="120">
+  <div class="two"><div><label for="nights">Nights away</label><input id="nights" type="number" min="0" max="365" inputmode="numeric"></div>
+  <div><label for="laundry">Laundry</label><select id="laundry"></select></div></div>
+  <label for="transport">Main transport</label><select id="transport"></select>
+  <label class="opt"><input type="checkbox" id="abroad"> <span>Going abroad</span></label>
+  <fieldset><legend>Weather</legend><div id="weather"></div></fieldset>
+  <fieldset><legend>Plans</legend><div id="activities"></div></fieldset>
+</form>
+<section class="sheet" aria-labelledby="lt">
+  <div class="head"><div><h2 id="lt">Your list</h2><p id="progress" role="status"></p></div>
+  <div class="acts"><button type="button" id="share">Copy link</button><button type="button" id="print">Print</button><button type="button" id="untick">Clear ticks</button><button type="button" id="reset">Undo all edits</button></div></div>
+  <p id="msg" role="status"></p><button type="button" id="mine" hidden>Go back to my own list</button>
+  <form id="addform" autocomplete="off"><div class="g"><label for="newname">Add an item</label><input id="newname" maxlength="120"></div><div><label for="newsec">Section</label><select id="newsec"></select></div><button class="main">Add</button></form>
+  <div id="list"></div>
+  <p class="official">Visa, passport, customs, baggage and battery rules change. Check them with the government of the country you're visiting, your own government's travel advice, and your airline or operator.</p>
+</section>
+</main>
+<footer><p>Clothing amounts include what you wear to travel. Lists stay in this browser, and a shared link holds the whole list inside it. Not affiliated with Wikipedia, Wiktionary or the Wikimedia Foundation. <a href="https://github.com/wikition/wikition.github.io">Code on GitHub</a></p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
