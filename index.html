@@ -11,8 +11,16 @@
 <meta property="og:url" content="https://wikition.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 3h16l5 7v19H3V10z' fill='%23bf4308'/%3E%3Ccircle cx='16' cy='9' r='3' fill='%23fff'/%3E%3Cpath d='M9 17h14M9 23h9' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>wikition</strong> <span>Get a packing list with the amounts already worked out.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/wikition/wikition.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <main>
 <form id="tag" class="tag" autocomplete="off">
   <div class="hole" aria-hidden="true"></div>
@@ -34,6 +42,35 @@
   <p class="official">Visa, passport, customs, baggage and battery rules change. Check them with the government of the country you're visiting, your own government's travel advice, and your airline or operator.</p>
 </section>
 </main>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What is wikition?</h2><div>
+<p class="gd-lead">Most packing lists tell you to bring socks. They don’t say how many. wikition asks how long you’re away, what the weather will be, what you’ll do there and whether you can wash clothes, then gives you a number for each thing and shows how it got there.</p>
+<p>The list also covers what people forget: arranging care for plants, refilling medicine and emptying the bin on the last day. You can change any amount, add your own items and remove what you don’t need. Your changes stay when you adjust the trip.</p>
+<h3>Who it’s for</h3>
+<ul><li>Families packing for a holiday</li><li>People with work trips every month</li><li>Anyone who has bought socks at an airport</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Describe the trip</h3><p>Enter nights away, transport, weather, plans and access to laundry.</p></li>
+<li><h3>Check the amounts</h3><p>Each clothing item says how its number was worked out.</p></li>
+<li><h3>Make it yours</h3><p>Edit names and amounts, add items and remove others.</p></li>
+<li><h3>Pack from it</h3><p>Tick things off on your phone, print the list or send a link to someone.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>Five nights, no laundry</h3><p class="gd-l">You enter</p><pre tabindex="0">5 nights, mild weather, plane</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">7 underwear (6 days, plus 1 spare)
+7 pairs of socks
+6 tops
+2 trousers or skirts</pre><p>Five nights is six days, because you need clothes on the day you travel home.</p></div>
+<div class="gd-ex"><h3>Two weeks with a weekly wash</h3><p class="gd-l">You enter</p><pre tabindex="0">14 nights, laundry once a week</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">9 underwear
+8 tops
+3 trousers or skirts</pre><p>Nearly three times as long, but only two more tops.</p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>Can I make a list for the whole family?</h3>
+<p>Each list is for one person. Make one per person and give each trip a name, then keep the links.</p>
+<h3>Does it know the baggage or visa rules?</h3>
+<p>No. It reminds you to check them with your airline and with official sources, because they change.</p>
+<h3>What happens when I share the link?</h3>
+<p>The link holds the whole list, so anyone who has it can read it. Your ticks aren’t included.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Clothing amounts include what you wear to travel. Lists stay in this browser, and a shared link holds the whole list inside it. Not affiliated with Wikipedia, Wiktionary or the Wikimedia Foundation. <a href="https://github.com/wikition/wikition.github.io">Code on GitHub</a></p></footer>
 <script type="module" src="app.js"></script>
 </body>
